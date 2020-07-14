@@ -1,0 +1,1 @@
+**gmin** is a G Suite administration command line program written in Go (Golang). It has been designed to work with Google Cloud Platform service accounts with a consistent syntax and simplicity in mind. If you are a G Suite admin who wants to automate your workflows then gmin aims to be a useful tool in your G Suite toolkit.
