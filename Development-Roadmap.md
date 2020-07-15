@@ -5,6 +5,7 @@
 ## Configuration
 * Integration with secrets managers like Google Secrets Manager or Hashicorp Vault
 * Granular setting of config file data
+* Switch service account JSON credentials
 
 ## API Functionality
 ### Admin SDK
