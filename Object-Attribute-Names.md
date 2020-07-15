@@ -48,7 +48,7 @@
 * aliases
 * archived
 * changePasswordAtNextLogin
-* christianName                     
+* christianName   - _gmin convenience_                    
 * creationTime
 * customSchemas
 * customerId
@@ -64,7 +64,7 @@
 * externalIds(type)
 * externalIds(value)
 * familyName
-* firstName                        
+* firstName   - _gmin convenience_                      
 * fullName
 * gender
 * gender(addressMeAs)
@@ -96,7 +96,7 @@
 * languages(customLanguage)
 * languages(languageCode)
 * lastLoginTime
-* lastName                          
+* lastName   - _gmin convenience_                          
 * locations
 * locations(area)
 * locations(buildingId)
@@ -115,7 +115,7 @@
 * notes(contentType)
 * notes(value)
 * nonEditableAliases
-* organisations
+* organisations   - _this spelling with s instead of z is a gmin convenience_
 * organisations(costcenter)
 * organisations(customtype)
 * organisations(department)
@@ -170,7 +170,7 @@
 * sshPublicKeys(expirationTimeUsec)
 * sshPublicKeys(fingerprint)
 * sshPublicKeys(key)
-* surname                           
+* surname   - _gmin convenience_                           
 * suspended
 * suspensionReason
 * thumbnailPhotoEtag
