@@ -27,5 +27,5 @@
 * User Photos
 * Verification Codes
 
-## gmin Functionality
+## General Functionality
 List pagination
