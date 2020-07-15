@@ -1,5 +1,3 @@
-# gmin Development Roadmap
-
 ## Documentation
 * Built-in help
 * Wiki
