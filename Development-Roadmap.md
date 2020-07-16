@@ -1,6 +1,6 @@
 ## Documentation
-* Built-in help
-* Wiki
+* Built-in help - ongoing
+* Wiki - ongoing
 
 ## Configuration
 * Integration with secrets managers like Google Secrets Manager or Hashicorp Vault
@@ -9,6 +9,8 @@
 
 ## API Functionality
 ### Admin SDK
+**Data Transfer API**
+
 **Directory API**
 * ChromeOS Devices
 * Customers
@@ -27,5 +29,7 @@
 * User Photos
 * Verification Codes
 
+**Reports API**
+
 ## General Functionality
-List pagination
+List pagination - implemented for groups, group members and users
