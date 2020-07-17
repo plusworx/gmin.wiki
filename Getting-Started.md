@@ -15,3 +15,5 @@ Once the set up steps above have been completed gmin can be initialised and used
 4. G Suite Customer ID. By default this is set to 'my_customer'.
 
 To test that gmin is working correctly try a simple command such as `gmin list users` or `gmin get user a.user@mydomain.org`. If you see output representing the information requested then you are all set.
+
+To get help from gmin itself, you can use the help flag (--help or -h). To get basic help you could run the command `gmin -h or --help`. To get help about a particular command you would enter `gmin <command> -h` where command might be something like `create` or `create user`.
