@@ -12,7 +12,7 @@
 **Data Transfer API**
 
 **Directory API**
-* ChromeOS Devices
+* ChromeOS Devices - In progress
 * Customers
 * Domain Aliases
 * Domains
