@@ -2,9 +2,21 @@ gmin is intended to be used by G Suite admins who are authorised to perform admi
 
 In order to use gmin, a bit of set up needs to happen. gmin needs four things before it can be put to work:
 
-1. A Google Cloud Platform (GCP) Project with the required API(s) enabled.
+1. A Google Cloud Platform (GCP) Project with the required API(s) enabled. At present gmin only uses the Admin SDK APIs.
 2. A service account created in the project, that has a JSON key credential file generated for it and has G Suite domain-wide delegation enabled.
-3. The project needs to be added to the list of API clients authorised for domain-wide delegation in G Suite, along with the required scopes to perform the requested actions.
+3. The project needs to be added to the list of API clients authorised for domain-wide delegation in G Suite, along with the required scopes to perform the requested actions. Currently, the scopes used are:
+```
+https://www.googleapis.com/auth/admin.directory.group
+https://www.googleapis.com/auth/admin.directory.group.member.readonly
+https://www.googleapis.com/auth/admin.directory.orgunit
+https://www.googleapis.com/auth/admin.directory.orgunit.readonly
+https://www.googleapis.com/auth/admin.directory.user
+https://www.googleapis.com/auth/admin.directory.user.alias
+https://www.googleapis.com/auth/admin.directory.user.alias.readonly
+https://www.googleapis.com/auth/admin.directory.user.readonly
+https://www.googleapis.com/auth/admin.directory.group.readonly
+https://www.googleapis.com/auth/admin.directory.group.member
+```
 4. A G Suite administrator email address for an admin that has sufficient privileges to perform requested actions. A G Suite super admin has rights to perform any action that gmin can do.
 
 Once the set up steps above have been completed gmin can be initialised and used. Place the gmin executable in a suitable folder/directory and run the command `gmin init`. Whenever this command is run successfully, the previous gmin configuration file will be overwritten. This command will ask for information and create a gmin configuration file (.gmin.yaml) for you. You will be asked for the following information:
