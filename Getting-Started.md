@@ -1,0 +1,17 @@
+gmin is intended to be used by G Suite admins who are authorised to perform administration tasks. The gmin code lives here on GitHub and prebuilt executable files are available for Linux, Mac and Windows. Download the executable suitable for your operating system from the [releases](https://github.com/plusworx/gmin/releases) page.
+
+In order to use gmin, a bit of set up needs to happen. gmin needs four things before it can be put to work:
+
+1. A Google Cloud Platform (GCP) Project with the required API(s) enabled.
+2. A service account created in the project, that has a JSON key credential file generated for it and has G Suite domain-wide delegation enabled.
+3. The project needs to be added to the list of API clients authorised for domain-wide delegation in G Suite, along with the required scopes to perform the requested actions.
+4. A G Suite administrator email address for an admin that has sufficient privileges to perform requested actions. A G Suite super admin has rights to perform any action that gmin can do.
+
+Once the set up steps above have been completed gmin can be initialised and used. Place the gmin executable in a suitable folder/directory and run the command `gmin init`. Whenever this command is run successfully, the previous gmin configuration file will be overwritten. This command will ask for information and create a gmin configuration file (.gmin.yaml) for you. You will be asked for the following information:
+
+1. Email address of the admin that gmin will use to perform tasks. This is mandatory.
+2. Path where the config file should be created. By default this is the current user's home folder/directory. If a path other than the default is specified, then every gmin command will need to have the path to the config file added with the --config flag.
+3. Path where service account JSON key credential file is stored. By default this is the current user's home folder/directory.
+4. G Suite Customer ID. By default this is set to 'my_customer'.
+
+To test that gmin is working correctly try a simple command such as `gmin list users` or `gmin get user a.user@mydomain.org`. If you see output representing the information requested then you are all set.
