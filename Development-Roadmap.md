@@ -16,7 +16,7 @@
 * Customers
 * Domain Aliases
 * Domains
-* Group Aliases
+* Group Aliases - implemented in v0.4.0
 * Mobile Devices
 * Notifications
 * Privileges
@@ -25,7 +25,7 @@
 * Roles
 * Schemas
 * Tokens
-* User Aliases
+* User Aliases - implemented in v0.4.0
 * User Photos
 * Verification Codes
 
