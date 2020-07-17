@@ -4,7 +4,7 @@
 
 ## Configuration
 * Integration with secrets managers like Google Secrets Manager or Hashicorp Vault
-* Granular setting of config file data
+* Granular setting of config file data - implemented in v0.4.0 as set command. Will be renamed setconfig in v0.5.0.
 * Switch service account JSON credentials
 
 ## API Functionality
