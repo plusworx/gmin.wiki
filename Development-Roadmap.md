@@ -33,5 +33,5 @@
 **Reports API**
 
 ## General Functionality
-Enable pipe input to commands
-List pagination - implemented for groups, group members and users
+* Enable pipe input to commands
+* List pagination - implemented for groups, group members and users
