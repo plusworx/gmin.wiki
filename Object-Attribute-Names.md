@@ -107,10 +107,8 @@
 * locations(type)
 * name
 * name(familyName)
-* name(givenName)
 * name(fullName)
 * name(givenName)
-* name(familyName)
 * notes
 * notes(contentType)
 * notes(value)
