@@ -16,7 +16,7 @@
 * Customers
 * Domain Aliases
 * Domains
-* Group Aliases - implemented in v0.4.0
+* ~~Group Aliases~~ - implemented in v0.4.0
 * Mobile Devices
 * Notifications
 * Privileges
@@ -25,11 +25,12 @@
 * Roles
 * Schemas
 * Tokens
-* User Aliases - implemented in v0.4.0
+* ~~User Aliases~~ - implemented in v0.4.0
 * User Photos
 * Verification Codes
 
 **Reports API**
 
 ## General Functionality
+Enable pipe input to commands
 List pagination - implemented for groups, group members and users
