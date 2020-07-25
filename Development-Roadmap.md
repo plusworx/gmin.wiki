@@ -3,8 +3,9 @@
 * Wiki - ongoing
 
 ## Configuration
+* Enable use of environment variables
 * Integration with secrets managers like Google Secrets Manager or Hashicorp Vault
-* Granular setting of config file data - implemented in v0.4.0 as set command. Will be renamed to setconfig in v0.5.0.
+* ~~Granular setting of config file data~~ - implemented in v0.4.0 as set command. Will be renamed to setconfig in v0.5.0.
 * Switch service account JSON credentials
 
 ## API Functionality
