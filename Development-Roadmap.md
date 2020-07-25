@@ -36,3 +36,4 @@
 ## General Functionality
 * Enable pipe input to commands
 * List pagination - implemented for groups, group members and users
+* Additional help with show function for valid attributes and types
