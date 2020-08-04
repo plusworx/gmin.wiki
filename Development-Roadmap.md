@@ -3,9 +3,9 @@
 * Wiki - ongoing
 
 ## Configuration
-* Enable use of environment variables
+* ~~Enable use of environment variables~~ implemented in v0.5.0
 * Integration with secrets managers like Google Secrets Manager or Hashicorp Vault
-* ~~Granular setting of config file data~~ - implemented in v0.4.0 as set command. Will be renamed to setconfig in v0.5.0.
+* ~~Granular setting of config file data~~ - implemented in v0.4.0 as set command.
 * Switch service account JSON credentials
 
 ## API Functionality
@@ -13,7 +13,7 @@
 **Data Transfer API**
 
 **Directory API**
-* ChromeOS Devices - In progress
+* ~~ChromeOS Devices~~ - implemented in v0.5.0
 * Customers
 * Domain Aliases
 * Domains
@@ -34,6 +34,7 @@
 **Reports API**
 
 ## General Functionality
-* Enable pipe input to commands
+* Enable pipe input to batch commands
+* Enable .csv file input to batch commands
 * List pagination - implemented for groups, group members and users
 * Additional help with show function for valid attributes and types
