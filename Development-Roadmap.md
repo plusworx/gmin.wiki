@@ -36,5 +36,6 @@
 ## General Functionality
 * Enable pipe input to batch commands
 * Enable .csv file input to batch commands
-* List pagination - implemented for groups, group members and users
+* Enable Google Sheet input to batch commands
+* ~~List pagination~~ - implemented in v0.5.0
 * Additional help with show function for valid attributes and types
